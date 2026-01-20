@@ -1,0 +1,37 @@
+{
+  "trackers":[
+    {"name":"Physics Theory Tracker","link":"https://docs.google.com/spreadsheets/d/1lyQAscx8b0Y2AAp9Abe2ygF_2htCA0Kl88gcaZxM3hg/edit","icon":"sheet"},
+    {"name":"EC Theory Tracker","link":"https://docs.google.com/spreadsheets/d/1YOijZbKB4099LeQJk_QnmB8H-omhN-x1HUWqjI29R0A/edit","icon":"sheet"},
+    {"name":"DS Theory Tracker","link":"https://docs.google.com/spreadsheets/d/12uekHc4qKnOO2lLn92JIBpWYMAbHIYIUQkhkNEjj1YA/edit","icon":"sheet"},
+    {"name":"DS Lab Tracker","link":"https://docs.google.com/spreadsheets/d/1lksaryCDewzcY6EE08xNiAYvVYFuOaGv2i84ziLzk3I/edit","icon":"sheet"},
+    {"name":"EC Lab Tracker","link":"https://docs.google.com/spreadsheets/d/1OzIvjMyG8hoDj9mSny-02zb6b-xLTb8rMmE4KrnFcpw/edit","icon":"sheet"},
+    {"name":"Physics Lab Tracker","link":"https://docs.google.com/spreadsheets/d/1KrEkJy9xqXzeuOBtolnjJSZ89tSSqRP4Cf6SFfp-p0U/edit","icon":"sheet"},
+    {"name":"Routine Scrapper","link":"https://routine.zohirrayhan.me/","icon":"routine"},
+    {"name":"DIU Student Portal","link":"https://studentportal.diu.edu.bd/","icon":"portal"}
+  ],
+
+  "quizzes":[
+    {"subject":"Physics","dates":[" 26Jan"]},
+    {"subject":"Electric Circuit","dates":[" 29Jan"]},
+    {"subject":"Data Structure","dates":[" 2Feb"]}
+  ],
+
+  "announcements":[
+    "DS Lab submission updated",
+    "Quiz routine published",
+    "Website v2 live"
+  ],
+
+  "social":[
+    {"name":"Messenger","link":"https://m.me/j/AbZVcw3iHqYjOuyp","icon":"facebook-messenger"},
+    {"name":"WhatsApp Group","link":"https://chat.whatsapp.com/LsmhahJ0muPDGdSg4N0k3r","icon":"whatsapp"},
+    {"name":"Telegram Community","link":"https://t.me/+5GlIMCC0E1cwOGM1","icon":"telegram"}
+  ],
+
+  "allowedRolls":[816,242,252],
+
+  "videos":[
+    {"title":"Data Structures - Full Course Using C and C++","link":"https://youtu.be/B31LgI4Y4DQ?si=GvO3uKFfrc7TzVXK"},
+    {"title":"C Programming & Data Structures","link":"https://www.youtube.com/watch?v=4OGMB4Fhh50&list=PLBlnK6fEyqRhX6r2uhhlubuF5QextdCSM"}
+  ]
+}

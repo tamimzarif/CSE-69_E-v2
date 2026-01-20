@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSE 69_E Resource Hub | v2</title>
+
+<link rel="icon" href="https://studentportal.diu.edu.bd/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div class="container">
+
+<header>
+  <h1>CSE 69_E Resource Hub</h1>
+  <p class="subtitle">All academic resources in one place</p>
+
+  <div class="dark-toggle">
+    <label class="switch">
+      <input type="checkbox" id="darkToggle">
+      <span class="slider"></span>
+    </label>
+    <span class="toggle-text">Dark Mode</span>
+  </div>
+</header>
+
+<section class="links" id="trackerLinks"></section>
+
+<section class="card">
+  <h3><i class="fa-solid fa-calendar-check"></i> Quiz Schedule</h3>
+  <ul id="quizList"></ul>
+</section>
+
+<section class="card">
+  <h3><i class="fa-solid fa-video"></i> Data Structure Video Tutorials</h3>
+  <div class="video-access">
+    <input type="number" id="rollInput" placeholder="Enter Roll Number">
+    <button id="accessBtn" onclick="checkAccess()">Access</button>
+  </div>
+  <ul id="videoList"></ul>
+</section>
+
+<section class="card">
+  <h3><i class="fa-solid fa-bullhorn"></i> Announcements</h3>
+  <ul id="announcementList"></ul>
+</section>
+
+<section class="card">
+  <h3><i class="fa-solid fa-hashtag"></i> Social Pages</h3>
+  <ul id="socialList"></ul>
+</section>
+
+<footer>
+  <p><i class="fa-solid fa-chart-line"></i> Visitors: <span id="counter">0</span></p>
+  <p class="version">Version: v2</p>
+  <p class="credit">Designed by <a href="https://portfolio.zarif.top/" target="_blank">Tamim Zarif</a></p>
+</footer>
+
+</div>
+
+<script src="js/app.js"></script>
+<script type="module" src="js/firebase.js"></script>
+
+<script>
+document.getElementById("darkToggle").addEventListener("change",()=>{
+  document.body.classList.toggle("dark");
+});
+</script>
+</body>
+</html>
